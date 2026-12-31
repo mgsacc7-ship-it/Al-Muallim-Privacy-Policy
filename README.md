@@ -1,6 +1,6 @@
 # Al-Muallim (المعلم) – Privacy Policy
 
-This repository hosts the official **Privacy Policy** for the Android game **Al-Muallim (المعلم)** (`com.almuallim.tycoon`), available in both **English** and **Arabic**.
+This repository hosts the official **Privacy Policy** for the Android game **Al-Muallim (المعلم)** (`com.almuallim.game`), available in both **English** and **Arabic**.
 
 ## Details
 - **Game:** Al-Muallim (المعلم)
