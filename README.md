@@ -1,10 +1,10 @@
 # Al-Muallim (المعلم) – Privacy Policy
 
-This repository hosts the official **Privacy Policy** for the Android game **Al-Muallim (المعلم)** (`com.almuallim.game`), available in both **English** and **Arabic**.
+This repository hosts the official **Privacy Policy** for the Android game **Al-Muallim (المعلم)** (`com.almuallim.tycoon`), available in both **English** and **Arabic**.
 
 ## Details
 - **Game:** Al-Muallim (المعلم)
-- **Package Name:** `com.almuallim.game`
+- **Package Name:** `com.almuallim.tycoon`
 - **Developer:** abdelkafy bourazza
 - **Country:** Morocco
 - **Contact:** [mgsacc7@gmail.com](mailto:mgsacc7@gmail.com)
