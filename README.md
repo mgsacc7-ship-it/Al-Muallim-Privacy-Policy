@@ -4,7 +4,7 @@ This repository hosts the official **Privacy Policy** for the Android game **Al-
 
 ## Details
 - **Game:** Al-Muallim (المعلم)
-- **Package Name:** `com.almuallim.tycoon`
+- **Package Name:** `com.almuallim.game`
 - **Developer:** abdelkafy bourazza
 - **Country:** Morocco
 - **Contact:** [mgsacc7@gmail.com](mailto:mgsacc7@gmail.com)
